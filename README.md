@@ -23,11 +23,11 @@ Le script 06 n'est pas de la détection d'anomalies : il classe l'**objet** (bot
 
 | Modèle | AUROC |
 |---|---|
-| Deep SVDD, CNN | — |
-| Autoencodeur convolutionnel | — |
+| Deep SVDD, CNN | **0.9945**|
+| Autoencodeur convolutionnel | **0.8052**|
 | ResNet18 + Deep SVDD | **0,9937** |
-| ViT-B/16 + Deep SVDD | — |
-| AnoGAN | — |
+| ViT-B/16 + Deep SVDD | **0.9963** |
+| AnoGAN | **0.8869** |
 
 ## Détails d'implémentation
 
