@@ -18,14 +18,6 @@ Bonus : `06_classification_categories.py` n'est pas de la détection d'anomalies
 - **Autoencodeur** (02) : encodeur 4 blocs conv (goulot 256×8×8), décodeur symétrique, Sigmoid en sortie ; Adam lr 1e-3, 50 epochs.
 - **AnoGAN** (05) : DCGAN (latent 100, 100 epochs, lr 2e-4). À l'inférence, `z` est optimisé par descente de gradient (200 pas) pour chaque image de test.
 
-## Résultats (catégorie « bottle », AUROC)
-| Modèle | AUROC |
-|---|---|
-| Deep SVDD CNN | à compléter |
-| Autoencodeur | à compléter |
-| ResNet18 + Deep SVDD | 0,9937 |
-| ViT-B/16 + Deep SVDD | à compléter |
-| AnoGAN | à compléter |
 
 ## Installation
 ```bash
