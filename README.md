@@ -10,20 +10,16 @@ Le cadre est **non supervisé** : les modèles sont entraînés uniquement sur d
 
 | Script | Modèle | Entrée | Score d'anomalie |
 |---|---|---|---|
-| `01_deep_svdd_cnn.py` | Deep SVDD, CNN entraîné de zéro | voir le script | distance² au centre |
-| `02_autoencoder.py` | Autoencodeur convolutionnel, entraîné de zéro | 128×128, pixels dans [0, 1] | erreur de reconstruction (MSE) |
-| `03_resnet18_deep_svdd.py` | ResNet18 pré-entraîné ImageNet + Deep SVDD | 224×224, normalisation ImageNet | distance² au centre |
-| `04_vit_deep_svdd.py` | ViT-B/16 pré-entraîné ImageNet + Deep SVDD | 224×224, normalisation ImageNet | distance² au centre |
-| `05_anogan.py` | DCGAN + recherche du meilleur vecteur latent par image (type AnoGAN) | 64×64, pixels dans [-1, 1] | erreur résiduelle + erreur de features du discriminateur |
-| `06_classification_categories.py` | ResNet18 fine-tuné (classification des catégories d'objets) | 224×224, normalisation ImageNet | sans objet (accuracy, matrice de confusion) |
+| `autoencoder.py` | Autoencodeur convolutionnel, entraîné de zéro | 128×128, pixels dans [0, 1] | erreur de reconstruction (MSE) |
+| `resnet18_deep_svdd.py` | ResNet18 pré-entraîné ImageNet + Deep SVDD | 224×224, normalisation ImageNet | distance² au centre |
+| `vit_deep_svdd.py` | ViT-B/16 pré-entraîné ImageNet + Deep SVDD | 224×224, normalisation ImageNet | distance² au centre |
+| `classification_categories.py` | ResNet18 fine-tuné (classification des catégories d'objets) | 224×224, normalisation ImageNet | sans objet (accuracy, matrice de confusion) |
 
-Le script 06 n'est pas de la détection d'anomalies : il classe l'**objet** (bottle, cable, screw…) et sert d'expérience complémentaire.
 
 ## Résultats (catégorie « bottle »)
 
 | Modèle | AUROC |
 |---|---|
-| Deep SVDD, CNN | **0.9945**|
 | Autoencodeur convolutionnel | **0.8052**|
 | ResNet18 + Deep SVDD | **0,9937** |
 | ViT-B/16 + Deep SVDD | **0.9963** |
